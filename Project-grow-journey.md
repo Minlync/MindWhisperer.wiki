@@ -7,3 +7,8 @@ Hello, I am Evelyn. The founder/Designer/and also a front-end UI developer of th
 - Chatbot on processing 
 - Frontend revisit
 
+
+-------------------
+Jul 22
+
+Adjusted the Sign up page
