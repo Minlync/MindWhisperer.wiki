@@ -12,3 +12,5 @@ Hello, I am Evelyn. The founder/Designer/and also a front-end UI developer of th
 Jul 22
 
 Adjusted the Sign up page
+<img width="1239" alt="Screenshot 2024-07-22 at 10 24 42 PM" src="https://github.com/user-attachments/assets/44576905-871c-4610-a9dc-a690f7eff5b5">
+
